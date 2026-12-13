@@ -224,3 +224,84 @@ button:active {
     font-size: 78px;
     margin: 12px 0;
 }
+ .gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    width: 100%;
+    margin: 14px 0;
+
+ }
+
+.food {
+    border-radius: 13px;
+    min-height: 110px;
+    display: grid;
+    place-items: center;
+    font-size: 44px;
+    background: linear-gradient(145deg, #ffe0e8, #fff4dc);
+
+.food:nth-child(2) {
+    background: linear-gradient(145deg, #ffedcf, #f9c9d5);
+}
+
+.food:nth-child(3) {
+    background: linear-gradient(145deg, #fbd4de, #fbd4df);
+}
+
+.food:nth-child(4) {
+    background: linear-gradient(145deg, #ffedce, #fbd4df);
+}
+
+.note {
+    width: 100%;
+    text-align: left;
+    background: #fffdfb;
+    padding: 24px 21px;
+    border-radius: 7px;
+    box-shadow: 0 10px 30px #a77a8426;
+    font-family: 'DM Serif Display' , serif;
+    line-height: 1.75;
+    font-size: 15px;
+    color: #65505a;
+    border-left: 3px solid;
+    margin-bottom: 20px;
+}
+
+.final-name {
+    font-family: Pacifico, cursive;
+    color: #df6593;
+    font-size: 42px;
+}
+
+.progress {
+    position: absolute;
+    top: 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 5px;
+    z-index: 5;
+}
+
+.progress i {
+    width: 16px;
+    height: 3px;
+    border-radius: 4px;
+    background: #e8cbd5;
+}
+
+.progress i.on {
+    background: #e16d98;
+}
+
+@media (min-width: 600px) {
+    .phone {
+        height: 850px;
+        border-radius: 28px;
+    }
+
+    .screen {
+        border-radius: 28px;
+    }
+}
