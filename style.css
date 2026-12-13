@@ -2,9 +2,9 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Nunito:wght@400;600;700;800&family=Pacifico&display=swap');
 
 :root {
-    --pink: #ed6f9b
-    --deep: #17152e
-    --cream: #fffaf5
+    --pink: #ed6f9b;
+    --deep: #17152e;
+    --cream: #fffaf5;
 }
 
 * {
@@ -266,6 +266,7 @@ button:active {
     color: #65505a;
     border-left: 3px solid;
     margin-bottom: 20px;
+    border-left: 3px solid var(--pink);
 }
 
 .final-name {

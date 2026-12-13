@@ -15,6 +15,9 @@ progress.innerHTML = [...screens].map((screen, i) => {
 //  change screen
 
 function go(n) {
+    if (n < 0 || n >= screens.length) {
+        return;
+    }
     step = n;
     screens.forEach((screen, i) => {
         screen.classList.toggle("active", i === n); 
@@ -26,8 +29,20 @@ function go(n) {
 }
 
 // select birthday cake 
-function chooseCake(cake) {
-    document.getElementById("chosenCake").textContent = cake;
+function choosecake(cake) {
+    document.getElementById("chosencake").textContent = cake;
 
     go(4);
 }
+
+// Change birthday person's name here
+const birthdayName = "Ananya";
+
+document.getElementById("nameA").textContent =
+    birthdayName + "!";
+
+document.getElementById("nameB").textContent =
+    birthdayName;
+
+document.getElementById("nameC").textContent =
+    birthdayName + "!";
