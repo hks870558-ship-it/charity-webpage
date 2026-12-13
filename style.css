@@ -94,7 +94,7 @@ p {
     font-weight: 800;
 }
 
-.button {
+button {
     border: none;
     border-radius: 3px;
     padding: 13px 24px;
@@ -240,7 +240,7 @@ button:active {
     place-items: center;
     font-size: 44px;
     background: linear-gradient(145deg, #ffe0e8, #fff4dc);
-
+}
 .food:nth-child(2) {
     background: linear-gradient(145deg, #ffedcf, #f9c9d5);
 }
