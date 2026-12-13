@@ -45,3 +45,86 @@ body {
     );
     animation: appear .65s ease both;
 }
+
+.screen.active {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+h1 {
+    font-family: 'DM Serif Display' , serif;
+    font-weight: 400;
+    font-size: clamp(30px, 8vw, 43px);
+    line-height: 1.08;
+    color: #453447;
+    margin: 12px 0;
+}
+
+p {
+    line-height: 1.6;
+    font-size: 14px;
+    margin: 8px 0 18px;
+    color: #51424d;
+}
+
+.script {
+    font-family: pacifico, cursive;
+    color: var(--pink);
+}
+
+.kicker {
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #d27c9c;
+    font-weight: 800;
+}
+
+.button {
+    border: none;
+    border-radius: 3px;
+    padding: 13px 24px;
+    background: linear-gradient(110deg, #f18ab0, #df5f91);
+    color: white;
+    font: 800 12px Nunito;
+    letter-spacing: .5px;
+    box-shadow: 0 8px 18px #dc6c9638;
+    cursor: pointer;
+    transition: .2s;
+}
+
+button:active {
+    transform: scale(.96);
+}
+
+.hero-art {
+    font-size: 100px;
+    line-height: 1.3;
+    margin: 8px 0;
+    filter: drop-shadow(0 12px 12px #d8a4b366);
+}
+
+.envelope {
+    width: 210px;
+    height: 145px;
+    margin: 28px auto 25px;
+    position: relative;
+    background: #f6c6d3;
+    border-radius: 9px;
+    box-shadow: 0 15px 25px #9e647544;
+    transform: rotate(-4deg);
+}
